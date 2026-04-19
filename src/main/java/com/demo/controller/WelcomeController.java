@@ -11,6 +11,6 @@ public class WelcomeController {
     public String showWelcome(Model model) {
         model.addAttribute("staffName", "Nguyễn Văn An");
         model.addAttribute("department", "Phòng Kỹ thuật");
-        return "welcome";   // ViewResolver phải ghép: /WEB-INF/views/welcome.jsp
+        return "welcome";
     }
 }
